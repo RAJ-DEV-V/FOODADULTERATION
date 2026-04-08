@@ -1,0 +1,258 @@
+:root {
+    --brand: #0a66c2;
+    --brand-dark: #004182;
+    --ink: #1f2937;
+    --muted: #6b7280;
+    --surface: #ffffff;
+    --surface-soft: #f7f9fc;
+    --line: #d9e2ec;
+    --shadow: 0 24px 60px rgba(15, 23, 42, 0.08);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Manrope', sans-serif;
+    color: var(--ink);
+    background:
+        radial-gradient(circle at top left, rgba(10, 102, 194, 0.16), transparent 32%),
+        linear-gradient(180deg, #eef6ff 0%, #f8fbff 20%, #f5f7fb 100%);
+    min-height: 100vh;
+}
+
+.hero-shell {
+    padding-bottom: 2rem;
+}
+
+.navbar-brand {
+    color: var(--brand-dark);
+    letter-spacing: -0.03em;
+}
+
+.hero-section {
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+}
+
+.eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.45rem 0.8rem;
+    border-radius: 999px;
+    background: rgba(10, 102, 194, 0.1);
+    color: var(--brand-dark);
+    font-weight: 700;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+}
+
+.hero-stats {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+.hero-stats div,
+.form-panel,
+.filter-panel,
+.profile-card,
+.empty-state,
+.login-card {
+    background: rgba(255, 255, 255, 0.88);
+    backdrop-filter: blur(14px);
+    border: 1px solid rgba(255, 255, 255, 0.7);
+    box-shadow: var(--shadow);
+}
+
+.hero-stats div {
+    padding: 1rem;
+    border-radius: 1.1rem;
+}
+
+.hero-stats strong {
+    display: block;
+    font-size: 1.6rem;
+    color: var(--brand-dark);
+}
+
+.hero-stats span {
+    color: var(--muted);
+    font-size: 0.92rem;
+}
+
+.form-panel,
+.filter-panel,
+.login-card {
+    border-radius: 1.5rem;
+}
+
+.form-panel {
+    padding: 1.5rem;
+}
+
+.filter-panel {
+    padding: 1.2rem;
+}
+
+.profile-card {
+    border-radius: 1.4rem;
+    padding: 1.4rem;
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+    border: 1px solid transparent;
+}
+
+.profile-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 28px 60px rgba(10, 102, 194, 0.14);
+    border-color: rgba(10, 102, 194, 0.2);
+}
+
+.card-top {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+
+.profile-photo,
+.profile-fallback {
+    width: 78px;
+    height: 78px;
+    border-radius: 1.25rem;
+    flex-shrink: 0;
+}
+
+.profile-photo {
+    object-fit: cover;
+    border: 3px solid rgba(10, 102, 194, 0.12);
+}
+
+.profile-fallback {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, var(--brand) 0%, #7dc2ff 100%);
+    color: #fff;
+    font-weight: 800;
+    font-size: 1.5rem;
+    letter-spacing: 0.08em;
+}
+
+.profile-meta {
+    color: var(--brand-dark);
+    font-weight: 700;
+}
+
+.skills-wrap {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.55rem;
+    margin-top: 1.25rem;
+}
+
+.skill-tag {
+    border-radius: 999px;
+    background: #eef4ff;
+    color: var(--brand-dark);
+    padding: 0.45rem 0.8rem;
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+.card-actions {
+    display: flex;
+    gap: 0.75rem;
+    margin-top: 1.4rem;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, var(--brand) 0%, #0d7be8 100%);
+    border: none;
+    border-radius: 0.95rem;
+    font-weight: 700;
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+    background: linear-gradient(135deg, #0858a8 0%, #0a66c2 100%);
+}
+
+.btn-outline-secondary,
+.btn-light,
+.btn-outline-primary,
+.btn-outline-danger {
+    border-radius: 0.95rem;
+    font-weight: 700;
+}
+
+.results-count,
+.admin-pill {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.6rem 0.9rem;
+    border-radius: 999px;
+    background: #fff;
+    border: 1px solid var(--line);
+    color: var(--brand-dark);
+    font-weight: 700;
+}
+
+.empty-state {
+    border-radius: 1.5rem;
+    padding: 3rem 1.5rem;
+}
+
+.login-page {
+    background:
+        radial-gradient(circle at top right, rgba(10, 102, 194, 0.18), transparent 30%),
+        linear-gradient(180deg, #edf5ff 0%, #f5f8fd 100%);
+}
+
+.login-card {
+    width: min(100%, 440px);
+    padding: 2rem;
+}
+
+.credential-box {
+    border-radius: 1rem;
+    background: #f4f8fd;
+    border: 1px solid var(--line);
+    padding: 1rem;
+}
+
+.form-control,
+.form-select {
+    border-radius: 0.95rem;
+    padding: 0.8rem 0.95rem;
+    border-color: #cfdae7;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: rgba(10, 102, 194, 0.5);
+    box-shadow: 0 0 0 0.25rem rgba(10, 102, 194, 0.12);
+}
+
+@media (max-width: 991.98px) {
+    .hero-stats {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .card-actions {
+        flex-direction: column;
+    }
+
+    .form-panel,
+    .filter-panel,
+    .login-card,
+    .profile-card {
+        border-radius: 1.2rem;
+    }
+}

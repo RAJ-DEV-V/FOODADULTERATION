@@ -1,0 +1,53 @@
+Identifers-name given to different variable,function and itenty
+Rules:-
+1) Variablle name cannot start with number
+2) It can contain A-Z and a-z,(0-9),underscore
+Examoles:-
+1) Age
+   age
+   sum
+   Sum
+3)c does not have Boolean DATA TYPE
+Variable-It is a named memory which stores data temporarily during program execution 
+
+
+Data Type- variable_name=value : what type of data is going to be stored in variable
+TWO TYPES:
+1)PRIMITIVE[PRE DEFINED]
+2)Non Premitive[USER DEFINED]
+
+1)PRIMITIVE DATA TYPE:
+SHORT INT(2 BYTES),INT(4 BYTES), LONG INT(8 BYTES), FLOAT(4 BYTES), DOUBLE(8 BYTES), CHAR(1 BYTES)
+2)NON PRIMITIVE DATA TYPE:
+ARRAY,STRING,STRUCT,UNION
+
+FORMAT SPECIFIER:
+printf("The vaule of age is %d,%f,%c,%lf,%ld,",int d)
+\n-new line
+%.2f - upto 2 decimal places
+%.2lf - upto 2 decimal place
+CHAR-ONLY SINGLE CHARACTER USE SINGLE QUOTES
+
+A-65
+B-66
+C-67
+ACSII
+TILL Z-90
+a-97
+b-98
+z-122
+ascii
+0-48
+1-49
+9-57
+
+<stdio.h>
+int main(){
+int a;
+scanf("Enter the value %d",&a);
+printf("value entered by user is %d",a)
+}
+
+
+
+
